@@ -1,0 +1,9 @@
+[package]
+name = "mojibaked"
+version = "0.1.0"
+description = "Small C utilities for detecting and repairing common UTF-8/Windows-1252 mojibake."
+license = "MIT"
+repository = "https://github.com/yourname/mojibaked.git"
+
+[header]
+path = "include/mojibaked.h"
