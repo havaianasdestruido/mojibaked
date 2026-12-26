@@ -8,7 +8,7 @@ Add this repository to your `Cause.toml`:
 
 ```toml
 [dependencies]
-mojibaked = { git = "https://github.com/yourname/mojibaked.git", tag = "v0.1.0" }
+mojibaked = { git = "https://github.com/havaianasdestruido/mojibaked.git", tag = "v0.1.0" }
 ```
 
 The `repository` field and URL above are placeholders; replace them with your actual Git remote. Cause is decentralized, so this package does not require a central registry.
